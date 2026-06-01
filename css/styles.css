@@ -236,6 +236,11 @@ body {
   padding: var(--space-3);
   width: 320px;
   max-width: calc(100vw - 2rem);
+  max-height: calc(100vh - 90px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary) var(--color-bg-alt);
   box-shadow: var(--shadow-lg);
   display: none;
 }
