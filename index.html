@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprender Sin Fronteras lleva educación de calidad a niñas y niños de comunidades rurales en México. Modelo de negocio inclusivo con accesibilidad total siguiendo principios POUR.">
+  <meta name="keywords" content="educación rural, modelo inclusivo, niñas y niños, México, accesibilidad, POUR">
+  <meta name="author" content="Fernando Barraza Quintero">
+  <title>Aprender Sin Fronteras — Educación rural inclusiva en México</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='15' fill='%238B3A1F'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='serif' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Skip Link - Operable: permite saltar al contenido principal -->
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+  <a href="#nav-principal" class="skip-link">Saltar a la navegación</a>
+
+  <!-- ============================================================
+       BARRA DE ACCESIBILIDAD (Operable + Understandable)
+       ============================================================ -->
+  <div class="barra-accesibilidad">
+    <button id="btn-accesibilidad"
+            class="btn-accesibilidad"
+            aria-label="Abrir opciones de accesibilidad"
+            aria-expanded="false"
+            aria-controls="panel-accesibilidad">
+      <span aria-hidden="true">♿</span>
+    </button>
+
+    <div id="panel-accesibilidad"
+         class="panel-accesibilidad"
+         role="dialog"
+         aria-label="Opciones de accesibilidad"
+         aria-hidden="true">
+
+      <h2>Opciones de accesibilidad</h2>
+
+      <fieldset>
+        <legend>Tamaño de texto</legend>
+        <button type="button" class="btn-opcion" data-accion="texto-normal" aria-pressed="true">
+          <span aria-hidden="true">A</span> Normal
+        </button>
+        <button type="button" class="btn-opcion" data-accion="texto-grande" aria-pressed="false">
+          <span aria-hidden="true" style="font-size:1.2em">A</span> Grande
+        </button>
+        <button type="button" class="btn-opcion" data-accion="texto-muy-grande" aria-pressed="false">
+          <span aria-hidden="true" style="font-size:1.4em">A</span> Muy grande
+        </button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contraste y color</legend>
+        <button type="button" class="btn-opcion" data-accion="alto-contraste" aria-pressed="false">
+          <span aria-hidden="true">🌓</span> Alto contraste
+        </button>
+        <button type="button" class="btn-opcion" data-accion="escala-grises" aria-pressed="false">
+          <span aria-hidden="true">⚫</span> Escala de grises
+        </button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Lectura</legend>
+        <button type="button" class="btn-opcion" data-accion="enlaces-subrayados" aria-pressed="false">
+          <span aria-hidden="true">🔗</span> Enlaces subrayados
+        </button>
+        <button type="button" class="btn-opcion" data-accion="espaciado-amplio" aria-pressed="false">
+          <span aria-hidden="true">↔</span> Espaciado amplio
+        </button>
+        <button type="button" class="btn-opcion" data-accion="sin-animaciones" aria-pressed="false">
+          <span aria-hidden="true">⏸</span> Detener animaciones
+        </button>
+      </fieldset>
+
+      <button type="button" class="btn btn-secundario" data-accion="restablecer" style="width:100%;margin-top:0.5rem;">
+        Restablecer todo
+      </button>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HEADER (Robust: HTML semántico)
+       ============================================================ -->
+  <header class="header-sitio" role="banner">
+    <div class="contenedor header-contenido">
+      <a href="index.html" class="logo" aria-label="Aprender Sin Fronteras, ir al inicio">
+        <span class="logo-icono" aria-hidden="true">A</span>
+        <span class="logo-texto">
+          <span>Aprender Sin Fronteras</span>
+          <span class="logo-subtitulo">Educación rural inclusiva</span>
+        </span>
+      </a>
+
+      <button id="btn-menu-movil"
+              class="btn-menu-movil"
+              aria-label="Abrir menú de navegación"
+              aria-expanded="false"
+              aria-controls="nav-principal">
+        ☰ Menú
+      </button>
+
+      <nav id="nav-principal" class="nav-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="programa.html">El programa</a></li>
+          <li><a href="como-funciona.html">Cómo funciona</a></li>
+          <li><a href="impacto.html">Impacto</a></li>
+          <li><a href="apoya.html">Apoya</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" role="main">
+
+    <!-- ============================================================
+         HERO con ilustración SVG accesible
+         ============================================================ -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="contenedor hero-contenido">
+        <div class="hero-texto">
+          <span class="hero-etiqueta">Modelo de negocio social híbrido</span>
+          <h1 id="hero-titulo">
+            Llevamos aprendizaje hasta donde los <span class="destaque">niños están</span>
+          </h1>
+          <p class="hero-descripcion">
+            Educación de calidad para niñas y niños de comunidades rurales en México, sin
+            importar la distancia. Recursos accesibles, maestros comunitarios capacitados y
+            tecnología adaptada al entorno.
+          </p>
+          <div class="hero-acciones">
+            <a href="programa.html" class="btn btn-primario btn-grande">
+              Conoce el programa
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="apoya.html" class="btn btn-secundario btn-grande">
+              Quiero apoyar
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-ilustracion" aria-hidden="true">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración de niñas y niños aprendiendo">
+            <!-- Fondo circular -->
+            <circle cx="200" cy="200" r="180" fill="#F5E9DA"/>
+            <circle cx="200" cy="200" r="160" fill="#FDF8F3"/>
+
+            <!-- Sol -->
+            <circle cx="320" cy="100" r="35" fill="#D4823C"/>
+            <g stroke="#D4823C" stroke-width="3" stroke-linecap="round">
+              <line x1="320" y1="50" x2="320" y2="60"/>
+              <line x1="320" y1="140" x2="320" y2="150"/>
+              <line x1="270" y1="100" x2="280" y2="100"/>
+              <line x1="360" y1="100" x2="370" y2="100"/>
+              <line x1="285" y1="65" x2="292" y2="72"/>
+              <line x1="348" y1="128" x2="355" y2="135"/>
+            </g>
+
+            <!-- Montañas al fondo -->
+            <path d="M 50 250 L 120 180 L 180 240 L 240 170 L 320 230 L 360 200 L 360 280 L 50 280 Z" fill="#2D5A3F" opacity="0.4"/>
+            <path d="M 50 280 L 100 230 L 160 270 L 220 220 L 290 270 L 360 240 L 360 320 L 50 320 Z" fill="#2D5A3F" opacity="0.6"/>
+
+            <!-- Suelo -->
+            <ellipse cx="200" cy="340" rx="160" ry="20" fill="#8B6F47" opacity="0.3"/>
+
+            <!-- Casa de comunidad -->
+            <rect x="60" y="240" width="80" height="60" fill="#B85B1F"/>
+            <path d="M 50 240 L 100 200 L 150 240 Z" fill="#8B3A1F"/>
+            <rect x="85" y="265" width="20" height="35" fill="#5C2410"/>
+            <rect x="115" y="255" width="15" height="15" fill="#FFF8E7"/>
+
+            <!-- Niña con libro -->
+            <g transform="translate(190, 200)">
+              <!-- Cuerpo -->
+              <path d="M -20 60 Q -20 30 0 30 Q 20 30 20 60 L 20 100 L -20 100 Z" fill="#2D5A3F"/>
+              <!-- Cabeza -->
+              <circle cx="0" cy="15" r="22" fill="#D4A574"/>
+              <!-- Cabello -->
+              <path d="M -22 10 Q -22 -5 0 -7 Q 22 -5 22 10 Q 22 5 0 5 Q -22 5 -22 10 Z" fill="#3D2817"/>
+              <path d="M -22 10 L -22 30 L -18 30 L -18 12 Z" fill="#3D2817"/>
+              <path d="M 22 10 L 22 30 L 18 30 L 18 12 Z" fill="#3D2817"/>
+              <!-- Ojos -->
+              <circle cx="-6" cy="15" r="2" fill="#1A1410"/>
+              <circle cx="6" cy="15" r="2" fill="#1A1410"/>
+              <!-- Sonrisa -->
+              <path d="M -5 22 Q 0 25 5 22" stroke="#1A1410" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <!-- Libro -->
+              <rect x="-25" y="65" width="50" height="35" fill="#8B3A1F" rx="2"/>
+              <rect x="-22" y="68" width="44" height="29" fill="#FFF8E7"/>
+              <line x1="0" y1="68" x2="0" y2="97" stroke="#8B3A1F" stroke-width="1"/>
+              <line x1="-18" y1="75" x2="-4" y2="75" stroke="#8B3A1F" stroke-width="0.5"/>
+              <line x1="-18" y1="80" x2="-4" y2="80" stroke="#8B3A1F" stroke-width="0.5"/>
+              <line x1="-18" y1="85" x2="-4" y2="85" stroke="#8B3A1F" stroke-width="0.5"/>
+              <line x1="4" y1="75" x2="18" y2="75" stroke="#8B3A1F" stroke-width="0.5"/>
+              <line x1="4" y1="80" x2="18" y2="80" stroke="#8B3A1F" stroke-width="0.5"/>
+              <line x1="4" y1="85" x2="18" y2="85" stroke="#8B3A1F" stroke-width="0.5"/>
+            </g>
+
+            <!-- Niño con tableta -->
+            <g transform="translate(270, 215)">
+              <!-- Cuerpo -->
+              <path d="M -18 50 Q -18 25 0 25 Q 18 25 18 50 L 18 85 L -18 85 Z" fill="#1B4F7A"/>
+              <!-- Cabeza -->
+              <circle cx="0" cy="12" r="20" fill="#C49060"/>
+              <!-- Cabello -->
+              <path d="M -20 8 Q -20 -8 0 -8 Q 20 -8 20 8 Q 20 -2 10 -3 Q 0 -4 -10 -3 Q -20 -2 -20 8 Z" fill="#1A1410"/>
+              <!-- Ojos -->
+              <circle cx="-5" cy="12" r="1.8" fill="#1A1410"/>
+              <circle cx="5" cy="12" r="1.8" fill="#1A1410"/>
+              <!-- Sonrisa -->
+              <path d="M -4 19 Q 0 22 4 19" stroke="#1A1410" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <!-- Tableta -->
+              <rect x="-20" y="55" width="40" height="28" fill="#1A1410" rx="3"/>
+              <rect x="-17" y="58" width="34" height="22" fill="#4A90E2"/>
+              <circle cx="0" cy="69" r="3" fill="#FFF"/>
+              <path d="M -3 67 L 3 69 L -3 71 Z" fill="#4A90E2"/>
+            </g>
+
+            <!-- Estrella decorativa -->
+            <g transform="translate(80, 100)" fill="#D4823C">
+              <path d="M 0 -10 L 3 -3 L 10 0 L 3 3 L 0 10 L -3 3 L -10 0 L -3 -3 Z"/>
+            </g>
+            <g transform="translate(340, 250)" fill="#8B3A1F">
+              <path d="M 0 -8 L 2.4 -2.4 L 8 0 L 2.4 2.4 L 0 8 L -2.4 2.4 L -8 0 L -2.4 -2.4 Z"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ESTADÍSTICAS
+         ============================================================ -->
+    <section class="stats" aria-labelledby="stats-titulo">
+      <div class="contenedor">
+        <h2 id="stats-titulo" class="sr-only">Estadísticas del impacto</h2>
+        <ul class="stats-grid" role="list">
+          <li>
+            <div class="stat-numero" aria-label="Mil quinientos">1,500+</div>
+            <div class="stat-etiqueta">Niñas y niños alcanzados</div>
+          </li>
+          <li>
+            <div class="stat-numero">12</div>
+            <div class="stat-etiqueta">Comunidades rurales</div>
+          </li>
+          <li>
+            <div class="stat-numero">45</div>
+            <div class="stat-etiqueta">Maestros comunitarios</div>
+          </li>
+          <li>
+            <div class="stat-numero">6</div>
+            <div class="stat-etiqueta">Canales de aprendizaje</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROBLEMA
+         ============================================================ -->
+    <section class="problema" aria-labelledby="problema-titulo">
+      <div class="contenedor">
+        <div class="seccion-titulo">
+          <span class="seccion-etiqueta">El problema</span>
+          <h2 id="problema-titulo">Una brecha que separa futuros</h2>
+          <p>
+            En México, miles de niñas y niños rurales enfrentan barreras estructurales
+            que limitan su derecho a una educación de calidad.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="tarjeta">
+            <div class="tarjeta-icono" aria-hidden="true">📍</div>
+            <h3>Distancia geográfica</h3>
+            <p>
+              Las escuelas más cercanas pueden estar a horas de camino, lo que dificulta
+              la asistencia diaria.
+            </p>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta-icono" aria-hidden="true">📚</div>
+            <h3>Falta de materiales</h3>
+            <p>
+              Libros, cuadernos y recursos didácticos escasos o ausentes en las
+              comunidades más alejadas.
+            </p>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta-icono" aria-hidden="true">👩‍🏫</div>
+            <h3>Escasez de maestros</h3>
+            <p>
+              Pocos docentes capacitados disponibles para zonas rurales por las
+              condiciones de aislamiento.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CANALES DE INTERACCIÓN
+         ============================================================ -->
+    <section class="canales" aria-labelledby="canales-titulo">
+      <div class="contenedor">
+        <div class="seccion-titulo">
+          <span class="seccion-etiqueta">Nuestra solución</span>
+          <h2 id="canales-titulo">Seis caminos hacia el aprendizaje</h2>
+          <p>
+            Diseñamos múltiples canales para que cada comunidad acceda al conocimiento
+            según sus recursos y contexto.
+          </p>
+        </div>
+
+        <div class="canales-grid">
+          <article class="canal">
+            <div class="canal-icono" aria-hidden="true">📱</div>
+            <div>
+              <h3>Tabletas offline</h3>
+              <p>Dispositivos con material educativo descargable, sin necesidad de internet.</p>
+            </div>
+          </article>
+
+          <article class="canal">
+            <div class="canal-icono" aria-hidden="true">🏠</div>
+            <div>
+              <h3>Centros comunitarios</h3>
+              <p>Espacios habilitados dentro de la comunidad para sesiones grupales.</p>
+            </div>
+          </article>
+
+          <article class="canal">
+            <div class="canal-icono" aria-hidden="true">📻</div>
+            <div>
+              <h3>Radio educativa</h3>
+              <p>Programas de aprendizaje por radio local, accesibles sin electricidad.</p>
+            </div>
+          </article>
+
+          <article class="canal">
+            <div class="canal-icono" aria-hidden="true">📦</div>
+            <div>
+              <h3>Kits de materiales</h3>
+              <p>Libros, cuadernos y materiales de bajo costo distribuidos en comunidades.</p>
+            </div>
+          </article>
+
+          <article class="canal">
+            <div class="canal-icono" aria-hidden="true">🚶</div>
+            <div>
+              <h3>Maestros itinerantes</h3>
+              <p>Docentes capacitados que visitan distintas comunidades por calendario.</p>
+            </div>
+          </article>
+
+          <article class="canal">
+            <div class="canal-icono" aria-hidden="true">💬</div>
+            <div>
+              <h3>WhatsApp y SMS</h3>
+              <p>Comunicación con familias y seguimiento del progreso vía mensajería básica.</p>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center;margin-top:3rem;">
+          <a href="como-funciona.html" class="btn btn-primario">Ver cómo funciona en detalle</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA BANNER
+         ============================================================ -->
+    <section class="cta-banner" aria-labelledby="cta-titulo">
+      <div class="contenedor">
+        <h2 id="cta-titulo">Cada niña y niño merece la oportunidad de aprender</h2>
+        <p>
+          Únete a una red de familias, gobiernos, empresas y donantes que está cerrando
+          la brecha educativa en comunidades rurales de México.
+        </p>
+        <a href="apoya.html" class="btn btn-primario btn-grande">Quiero ser parte del cambio</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer-sitio" role="contentinfo">
+    <div class="contenedor">
+      <div class="footer-grid">
+        <div class="footer-marca">
+          <div class="logo" style="color:#FFFFFF;">
+            <span class="logo-icono" aria-hidden="true">A</span>
+            <span class="logo-texto">
+              <span style="color:#FFFFFF;">Aprender Sin Fronteras</span>
+              <span class="logo-subtitulo" style="color:#D5C5B5;">Educación rural inclusiva</span>
+            </span>
+          </div>
+          <p>
+            Modelo de negocio social híbrido que lleva educación de calidad a niñas
+            y niños de comunidades rurales en México.
+          </p>
+        </div>
+
+        <nav class="footer-col" aria-label="Sobre nosotros">
+          <h3>Programa</h3>
+          <ul>
+            <li><a href="programa.html">El programa</a></li>
+            <li><a href="como-funciona.html">Cómo funciona</a></li>
+            <li><a href="impacto.html">Nuestro impacto</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Participa">
+          <h3>Participa</h3>
+          <ul>
+            <li><a href="apoya.html">Apoya el programa</a></li>
+            <li><a href="apoya.html#voluntariado">Voluntariado</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Recursos">
+          <h3>Recursos</h3>
+          <ul>
+            <li><a href="accesibilidad.html">Accesibilidad</a></li>
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Términos y condiciones</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-base">
+        <p>
+          © 2026 Aprender Sin Fronteras. Proyecto académico — Universidad del Valle de México.
+          <br>
+          Sitio diseñado siguiendo los principios <a href="accesibilidad.html">POUR (WCAG 2.1)</a>
+          para máxima accesibilidad.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

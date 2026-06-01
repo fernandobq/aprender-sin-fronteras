@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta a Aprender Sin Fronteras. Formulario accesible para gobiernos, empresas, donantes y voluntarios interesados en sumarse al programa.">
+  <title>Contacto — Aprender Sin Fronteras</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='15' fill='%238B3A1F'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='serif' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+  <a href="#formulario-contacto" class="skip-link">Saltar al formulario</a>
+
+  <div class="barra-accesibilidad">
+    <button id="btn-accesibilidad" class="btn-accesibilidad" aria-label="Abrir opciones de accesibilidad" aria-expanded="false" aria-controls="panel-accesibilidad">
+      <span aria-hidden="true">♿</span>
+    </button>
+    <div id="panel-accesibilidad" class="panel-accesibilidad" role="dialog" aria-label="Opciones de accesibilidad" aria-hidden="true">
+      <h2>Opciones de accesibilidad</h2>
+      <fieldset>
+        <legend>Tamaño de texto</legend>
+        <button type="button" class="btn-opcion" data-accion="texto-normal" aria-pressed="true"><span aria-hidden="true">A</span> Normal</button>
+        <button type="button" class="btn-opcion" data-accion="texto-grande" aria-pressed="false"><span aria-hidden="true" style="font-size:1.2em">A</span> Grande</button>
+        <button type="button" class="btn-opcion" data-accion="texto-muy-grande" aria-pressed="false"><span aria-hidden="true" style="font-size:1.4em">A</span> Muy grande</button>
+      </fieldset>
+      <fieldset>
+        <legend>Contraste y color</legend>
+        <button type="button" class="btn-opcion" data-accion="alto-contraste" aria-pressed="false"><span aria-hidden="true">🌓</span> Alto contraste</button>
+        <button type="button" class="btn-opcion" data-accion="escala-grises" aria-pressed="false"><span aria-hidden="true">⚫</span> Escala de grises</button>
+      </fieldset>
+      <fieldset>
+        <legend>Lectura</legend>
+        <button type="button" class="btn-opcion" data-accion="enlaces-subrayados" aria-pressed="false"><span aria-hidden="true">🔗</span> Enlaces subrayados</button>
+        <button type="button" class="btn-opcion" data-accion="espaciado-amplio" aria-pressed="false"><span aria-hidden="true">↔</span> Espaciado amplio</button>
+        <button type="button" class="btn-opcion" data-accion="sin-animaciones" aria-pressed="false"><span aria-hidden="true">⏸</span> Detener animaciones</button>
+      </fieldset>
+      <button type="button" class="btn btn-secundario" data-accion="restablecer" style="width:100%;margin-top:0.5rem;">Restablecer todo</button>
+    </div>
+  </div>
+
+  <header class="header-sitio" role="banner">
+    <div class="contenedor header-contenido">
+      <a href="index.html" class="logo" aria-label="Aprender Sin Fronteras, ir al inicio">
+        <span class="logo-icono" aria-hidden="true">A</span>
+        <span class="logo-texto"><span>Aprender Sin Fronteras</span><span class="logo-subtitulo">Educación rural inclusiva</span></span>
+      </a>
+      <button id="btn-menu-movil" class="btn-menu-movil" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-principal">☰ Menú</button>
+      <nav id="nav-principal" class="nav-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="programa.html">El programa</a></li>
+          <li><a href="como-funciona.html">Cómo funciona</a></li>
+          <li><a href="impacto.html">Impacto</a></li>
+          <li><a href="apoya.html">Apoya</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" role="main">
+
+    <div class="page-header">
+      <div class="contenedor">
+        <nav aria-label="Migas de pan" class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-current="page">Contacto</li>
+          </ol>
+        </nav>
+        <h1>Contacto</h1>
+        <p>
+          Cuéntanos quién eres y cómo te gustaría participar. Responderemos en menos de
+          dos días hábiles con una propuesta clara y específica para ti.
+        </p>
+      </div>
+    </div>
+
+    <section>
+      <div class="contenedor">
+
+        <div class="grid-2" style="margin-bottom:3rem;">
+          <article class="tarjeta">
+            <div class="tarjeta-icono" aria-hidden="true">📧</div>
+            <h3>Correo electrónico</h3>
+            <p>
+              Para temas generales y comerciales:<br>
+              <a href="mailto:contacto@aprendersinfronteras.mx">contacto@aprendersinfronteras.mx</a>
+            </p>
+            <p>
+              Para alianzas institucionales:<br>
+              <a href="mailto:alianzas@aprendersinfronteras.mx">alianzas@aprendersinfronteras.mx</a>
+            </p>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta-icono" aria-hidden="true">📞</div>
+            <h3>Teléfono</h3>
+            <p>
+              Lunes a viernes de 9:00 a 18:00 horas (Ciudad de México):<br>
+              <a href="tel:+525555555555">+52 55 5555 5555</a>
+            </p>
+            <p>
+              WhatsApp para comunidades:<br>
+              <a href="https://wa.me/525555555555">+52 55 5555 5555</a>
+            </p>
+          </article>
+        </div>
+
+        <h2 style="text-align:center; font-family: var(--font-display); font-size: var(--fs-xl); margin-bottom: 1rem;">
+          Escríbenos
+        </h2>
+        <p style="text-align:center; margin-bottom: 2rem; color: var(--color-text-soft);">
+          Todos los campos marcados con <span class="requerido" aria-label="asterisco rojo, requerido">*</span> son obligatorios.
+        </p>
+
+        <form id="formulario-contacto" class="formulario" novalidate aria-labelledby="form-titulo">
+          <h3 id="form-titulo" class="sr-only">Formulario de contacto</h3>
+
+          <div id="mensaje-exito" class="mensaje-exito" hidden tabindex="-1" role="alert">
+            ✓ ¡Mensaje enviado! Te responderemos en menos de 2 días hábiles.
+          </div>
+
+          <div class="campo">
+            <label for="nombre">
+              Nombre completo <span class="requerido" aria-hidden="true">*</span>
+            </label>
+            <input type="text"
+                   id="nombre"
+                   name="nombre"
+                   required
+                   autocomplete="name"
+                   aria-required="true"
+                   aria-describedby="ayuda-nombre error-nombre">
+            <small id="ayuda-nombre" class="campo-ayuda">Tal como te gustaría que te llamemos.</small>
+            <span id="error-nombre" class="campo-error" role="alert"></span>
+          </div>
+
+          <div class="campo">
+            <label for="correo">
+              Correo electrónico <span class="requerido" aria-hidden="true">*</span>
+            </label>
+            <input type="email"
+                   id="correo"
+                   name="correo"
+                   required
+                   autocomplete="email"
+                   aria-required="true"
+                   aria-describedby="ayuda-correo error-correo"
+                   inputmode="email">
+            <small id="ayuda-correo" class="campo-ayuda">Por aquí te responderemos.</small>
+            <span id="error-correo" class="campo-error" role="alert"></span>
+          </div>
+
+          <div class="campo">
+            <label for="organizacion">Organización (opcional)</label>
+            <input type="text"
+                   id="organizacion"
+                   name="organizacion"
+                   autocomplete="organization"
+                   aria-describedby="ayuda-organizacion">
+            <small id="ayuda-organizacion" class="campo-ayuda">Empresa, gobierno, ONG, fundación o asociación.</small>
+          </div>
+
+          <div class="campo">
+            <label for="asunto">
+              ¿En qué quieres participar? <span class="requerido" aria-hidden="true">*</span>
+            </label>
+            <select id="asunto"
+                    name="asunto"
+                    required
+                    aria-required="true"
+                    aria-describedby="error-asunto">
+              <option value="">— Selecciona una opción —</option>
+              <option value="gobierno">Soy de gobierno y quiero un convenio</option>
+              <option value="empresa">Mi empresa quiere financiar el programa (RSE)</option>
+              <option value="fundacion">Represento una fundación o ONG</option>
+              <option value="donante">Quiero donar a título personal</option>
+              <option value="voluntario">Quiero ser voluntario profesional</option>
+              <option value="licencia">Quiero replicar el modelo en mi región</option>
+              <option value="prensa">Soy de medios de comunicación</option>
+              <option value="otro">Otro tema</option>
+            </select>
+            <span id="error-asunto" class="campo-error" role="alert"></span>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">
+              Cuéntanos más <span class="requerido" aria-hidden="true">*</span>
+            </label>
+            <textarea id="mensaje"
+                      name="mensaje"
+                      required
+                      aria-required="true"
+                      aria-describedby="ayuda-mensaje error-mensaje"
+                      minlength="10"></textarea>
+            <small id="ayuda-mensaje" class="campo-ayuda">Mínimo 10 caracteres. Comparte el contexto que consideres relevante.</small>
+            <span id="error-mensaje" class="campo-error" role="alert"></span>
+          </div>
+
+          <div class="campo">
+            <label style="display:flex; align-items:flex-start; gap:0.75rem; cursor:pointer;">
+              <input type="checkbox" id="aceptar" name="aceptar" style="width:auto; min-height:auto; margin-top:6px;">
+              <span>
+                Acepto que se procesen mis datos para responder a esta consulta, según
+                nuestra <a href="#">política de privacidad</a>. No compartiremos tu
+                información con terceros.
+              </span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primario btn-grande" style="width:100%;">
+            Enviar mensaje
+          </button>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer-sitio" role="contentinfo">
+    <div class="contenedor">
+      <div class="footer-grid">
+        <div class="footer-marca">
+          <div class="logo" style="color:#FFFFFF;">
+            <span class="logo-icono" aria-hidden="true">A</span>
+            <span class="logo-texto"><span style="color:#FFFFFF;">Aprender Sin Fronteras</span><span class="logo-subtitulo" style="color:#D5C5B5;">Educación rural inclusiva</span></span>
+          </div>
+          <p>Modelo de negocio social híbrido que lleva educación de calidad a niñas y niños de comunidades rurales en México.</p>
+        </div>
+        <nav class="footer-col" aria-label="Sobre nosotros">
+          <h3>Programa</h3>
+          <ul>
+            <li><a href="programa.html">El programa</a></li>
+            <li><a href="como-funciona.html">Cómo funciona</a></li>
+            <li><a href="impacto.html">Nuestro impacto</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Participa">
+          <h3>Participa</h3>
+          <ul>
+            <li><a href="apoya.html">Apoya el programa</a></li>
+            <li><a href="apoya.html#voluntariado">Voluntariado</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Recursos">
+          <h3>Recursos</h3>
+          <ul>
+            <li><a href="accesibilidad.html">Accesibilidad</a></li>
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Términos y condiciones</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <p>© 2026 Aprender Sin Fronteras. Proyecto académico — Universidad del Valle de México.<br>Sitio diseñado siguiendo los principios <a href="accesibilidad.html">POUR (WCAG 2.1)</a> para máxima accesibilidad.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
